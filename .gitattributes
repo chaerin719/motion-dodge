@@ -1,0 +1,4 @@
+# Keep the exact bytes used to verify data/split.csv and trained checkpoints.
+data/split.csv -text
+*.pt binary
+*.npz binary

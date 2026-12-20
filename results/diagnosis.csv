@@ -1,0 +1,16 @@
+﻿id,true,screen_dx_pct,hip_world_max_mm,base,ankle,hip,both
+B_left_long_01,left,23.82,1.78,3,3,3,3
+B_right_long_01,right,-28.12,1.84,0,0,3,3
+B_duck_long_01,duck,0.06,1.68,3,3,3,3
+B_left_long_02,left,18.93,1.73,3,3,3,3
+B_right_long_02,right,-30.73,1.94,3,3,3,3
+B_duck_long_02,duck,1.39,1.73,3,3,3,3
+B_left_long_03,left,46.82,1.71,0,1,2,3
+B_right_long_03,right,-45.6,1.87,3,3,3,3
+B_duck_long_03,duck,-1.1,1.53,3,3,3,3
+B_left_shorts_01,left,26.29,1.67,3,3,3,3
+B_right_shorts_01,right,-32.78,1.68,2,0,3,3
+B_duck_shorts_01,duck,0.43,1.36,3,3,3,3
+B_left_shorts_02,left,27.73,1.96,0,0,1,2
+B_right_shorts_02,right,-39.04,1.84,3,3,3,3
+B_duck_shorts_02,duck,0.87,1.59,3,3,3,3

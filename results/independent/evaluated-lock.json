@@ -1,0 +1,38 @@
+{
+  "final": "both",
+  "seed": 42,
+  "epochs": 30,
+  "lr": 0.001,
+  "batch": 16,
+  "length": 30,
+  "stride": 15,
+  "labels": [
+    "duck",
+    "left",
+    "right"
+  ],
+  "split_hash": "2f87bd5406e9ef75dd5ac385dd8d8ef066df1203af4ad51194fa5228c3228645",
+  "training_ids": [
+    "B_duck_long_01",
+    "B_duck_long_02",
+    "B_duck_long_03",
+    "B_duck_shorts_01",
+    "B_duck_shorts_02",
+    "B_left_long_01",
+    "B_left_long_02",
+    "B_left_long_03",
+    "B_left_shorts_01",
+    "B_left_shorts_02",
+    "B_right_long_01",
+    "B_right_long_02",
+    "B_right_long_03",
+    "B_right_shorts_01",
+    "B_right_shorts_02"
+  ],
+  "models": {
+    "base": "28228b5eaf646c01abaa4285b7ab0193fd8005be12d24cb0978550f10f380ccf",
+    "ankle": "28cefbcb097214567ddea5473e013e67533e1383c1367e85206ac27c15006d13",
+    "hip": "094160c5505f1fc3fd5e40f9f5d4c612bbd4a9c648d94013ee2b05f40569e214",
+    "both": "27f33209bf17b225fda2263e0f975c1a68c0a0f0ca9d885653ce7205a2364ee6"
+  }
+}

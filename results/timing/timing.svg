@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="696" viewBox="0 0 1440 696">
+<title>구간을 고르는 방법과 영상 길이에 따른 왼쪽 피하기 오분류</title>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+<rect x="0" y="0" width="1440" height="696" fill="white"/>
+<text x="40" y="55" font-size="34" font-weight="700" text-anchor="start" fill="#172F48">동작을 어느 구간에서 판정하느냐에 따라 결과가 달라졌다</text>
+<text x="40" y="95" font-size="21" font-weight="400" text-anchor="start" fill="#495E73">참가자 B의 15편을 5겹 교차검증으로 3회 반복했다. 조건별 45회 판정에는 같은 영상이 세 번씩 포함된다.</text>
+<rect x="746" y="134" width="1" height="448" fill="#CFDAE2"/>
+<text x="40" y="154" font-size="25" font-weight="700" text-anchor="start" fill="#00756B">01   조건별 정답 횟수</text>
+<rect x="40" y="178" width="680" height="52" fill="#E9F0F5"/>
+<text x="56" y="211" font-size="19" font-weight="700" text-anchor="start" fill="#172F48">입력 조건</text>
+<text x="270" y="211" font-size="19" font-weight="700" text-anchor="middle" fill="#172F48">첫 구간</text>
+<text x="394" y="211" font-size="19" font-weight="700" text-anchor="middle" fill="#172F48">전체 평균</text>
+<text x="518" y="211" font-size="19" font-weight="700" text-anchor="middle" fill="#172F48">가중평균</text>
+<text x="642" y="211" font-size="19" font-weight="700" text-anchor="middle" fill="#172F48">마지막 구간</text>
+<rect x="40" y="231" width="680" height="68" fill="#FFFFFF"/>
+<text x="56" y="272" font-size="19" font-weight="700" text-anchor="start" fill="#172F48">원본</text>
+<text x="270" y="273" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">36/45</text>
+<text x="394" y="273" font-size="23" font-weight="700" text-anchor="middle" fill="#00756B">44/45</text>
+<text x="518" y="273" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">44/45</text>
+<rect x="581" y="231" width="139" height="68" fill="#FCEDE6"/>
+<text x="642" y="273" font-size="23" font-weight="700" text-anchor="middle" fill="#B54523">45/45</text>
+<rect x="40" y="300" width="680" height="68" fill="#F5F8FA"/>
+<text x="56" y="341" font-size="19" font-weight="700" text-anchor="start" fill="#172F48">앞에 15장 추가</text>
+<text x="270" y="342" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">27/45</text>
+<text x="394" y="342" font-size="23" font-weight="700" text-anchor="middle" fill="#00756B">44/45</text>
+<text x="518" y="342" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">44/45</text>
+<text x="642" y="342" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">45/45</text>
+<rect x="40" y="369" width="680" height="68" fill="#FFFFFF"/>
+<text x="56" y="410" font-size="19" font-weight="700" text-anchor="start" fill="#172F48">앞에 30장 추가</text>
+<text x="270" y="411" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">13/45</text>
+<text x="394" y="411" font-size="23" font-weight="700" text-anchor="middle" fill="#00756B">43/45</text>
+<text x="518" y="411" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">44/45</text>
+<text x="642" y="411" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">45/45</text>
+<rect x="40" y="438" width="680" height="68" fill="#F5F8FA"/>
+<text x="56" y="479" font-size="19" font-weight="700" text-anchor="start" fill="#172F48">끝 15장 제외</text>
+<text x="270" y="480" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">36/45</text>
+<text x="394" y="480" font-size="23" font-weight="700" text-anchor="middle" fill="#00756B">43/45</text>
+<text x="518" y="480" font-size="23" font-weight="700" text-anchor="middle" fill="#172F48">43/45</text>
+<rect x="581" y="438" width="139" height="68" fill="#FCEDE6"/>
+<text x="642" y="480" font-size="23" font-weight="700" text-anchor="middle" fill="#B54523">43/45</text>
+<text x="40" y="537" font-size="18" font-weight="400" text-anchor="start" fill="#495E73">앞에 추가한 장면은 처음 5프레임의 평균 자세를 반복한 모의 조건이다.</text>
+<text x="40" y="570" font-size="18" font-weight="400" text-anchor="start" fill="#495E73">마지막 구간은 15프레임 간격으로 만든 마지막 30프레임 묶음이다.</text>
+<text x="772" y="154" font-size="25" font-weight="700" text-anchor="start" fill="#00756B">02   실제 동작은 왼쪽 피하기</text>
+<rect x="772" y="193" width="18" height="18" fill="#00756B"/>
+<text x="798" y="209" font-size="18" font-weight="400" text-anchor="start" fill="#495E73">왼쪽</text>
+<rect x="898" y="193" width="18" height="18" fill="#B54523"/>
+<text x="924" y="209" font-size="18" font-weight="400" text-anchor="start" fill="#495E73">오른쪽</text>
+<rect x="1024" y="193" width="18" height="18" fill="#CBD6DF"/>
+<text x="1050" y="209" font-size="18" font-weight="400" text-anchor="start" fill="#495E73">몸 낮추기</text>
+<text x="1400" y="209" font-size="18" font-weight="400" text-anchor="end" fill="#495E73">예측 확률</text>
+<text x="772" y="271" font-size="20" font-weight="700" text-anchor="start" fill="#172F48">0~29번</text>
+<rect x="890" y="243" width="162.3816266655922" height="42" fill="#00756B"/>
+<text x="971.1908133327961" y="271" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">31.8%</text>
+<rect x="1052.3816266655922" y="243" width="301.1343276500702" height="42" fill="#B54523"/>
+<text x="1202.9487904906273" y="271" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">59.0%</text>
+<rect x="1353.5159543156624" y="243" width="46.48402288556099" height="42" fill="#CBD6DF"/>
+<text x="772" y="340" font-size="20" font-weight="700" text-anchor="start" fill="#172F48">15~44번</text>
+<rect x="890" y="312" width="237.6314663887024" height="42" fill="#00756B"/>
+<text x="1008.8157331943512" y="340" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">46.6%</text>
+<rect x="1127.6314663887024" y="312" width="226.70507669448853" height="42" fill="#B54523"/>
+<text x="1240.9840047359467" y="340" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">44.5%</text>
+<rect x="1354.336543083191" y="312" width="45.6634721159935" height="42" fill="#CBD6DF"/>
+<text x="772" y="409" font-size="20" font-weight="700" text-anchor="start" fill="#172F48">전체 평균</text>
+<rect x="890" y="381" width="200.0065541267395" height="42" fill="#00756B"/>
+<text x="990.0032770633698" y="409" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">39.2%</text>
+<rect x="1090.0065541267395" y="381" width="263.91970217227936" height="42" fill="#B54523"/>
+<text x="1221.9664052128792" y="409" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">51.7%</text>
+<rect x="1353.9262562990189" y="381" width="46.073747500777245" height="42" fill="#CBD6DF"/>
+<text x="772" y="478" font-size="20" font-weight="700" text-anchor="start" fill="#172F48">가중평균</text>
+<rect x="890" y="450" width="192.89392858743668" height="42" fill="#00756B"/>
+<text x="986.4469642937183" y="478" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">37.8%</text>
+<rect x="1082.8939285874367" y="450" width="270.95476627349854" height="42" fill="#B54523"/>
+<text x="1218.371311724186" y="478" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">53.1%</text>
+<rect x="1353.8486948609352" y="450" width="46.15130513906479" height="42" fill="#CBD6DF"/>
+<text x="772" y="537" font-size="17" font-weight="400" text-anchor="start" fill="#495E73">원본 B_left_shorts_02   /   초기값 43   /   프레임 번호는 0부터 시작</text>
+<text x="772" y="570" font-size="17" font-weight="400" text-anchor="start" fill="#495E73">가중평균은 화면 속 골반의 가로·세로 이동 범위가 큰 구간을 더 반영한다.</text>
+<rect x="40" y="605" width="1360" height="66" fill="#E9F6F2"/>
+<text x="62" y="646" font-size="23" font-weight="700" text-anchor="start" fill="#00756B">마지막 구간만 쓰면 원본은 모두 맞혔지만, 끝을 약 0.5초 줄이자 같은 왼쪽 영상에서 두 번 틀렸다.</text>
+</g></svg>

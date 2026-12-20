@@ -1,0 +1,13 @@
+﻿id,label,start_pct,end_pct,delta_pct
+A_left_floral_01,left,43.143,68.748,25.605
+A_right_floral_01,right,51.044,26.188,-24.856
+A_duck_floral_01,duck,44.74,42.529,-2.212
+A_left_floral_02,left,36.852,72.51,35.658
+A_right_floral_02,right,63.978,32.818,-31.16
+A_duck_floral_02,duck,47.888,46.08,-1.808
+A_left_floral_03,left,45.387,75.324,29.937
+A_right_floral_03,right,56.335,35.175,-21.16
+A_duck_floral_03,duck,49.231,49.212,-0.019
+A_left_leggings_01,left,41.551,66.977,25.426
+A_right_leggings_01,right,63.169,32.255,-30.914
+A_duck_leggings_01,duck,46.586,47.88,1.294

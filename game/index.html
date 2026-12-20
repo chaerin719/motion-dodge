@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion Dodge • 동작으로 피하는 장애물 게임</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main>
+<header>
+<h1 aria-label="Motion Dodge"><svg viewBox="0 0 52 40" aria-hidden="true"><path fill="#b6ff58" d="M0 36 16 4h9L9 36zm14 0L30 4h13l8 16-8 16H31l8-16-3-6-11 22z"/></svg>MOTION<i>DODGE</i></h1>
+<nav><button class="active" id="ai">AI 플레이</button><button id="hand">직접 플레이</button></nav>
+<a href="../results/independent/index.html">독립 테스트 결과 <span>↗</span></a>
+</header>
+<div class="layout">
+<section class="left">
+<div class="arena">
+<canvas id="track" width="1600" height="960" aria-label="세 갈래 도로 위 로봇과 장애물"></canvas>
+<div class="hud"><div><small>ROUND</small><strong id="no"></strong><em> / 12</em></div>
+<div id="status">준비</div>
+<div><small>SCORE</small><strong id="score"></strong></div></div>
+<div class="cue" id="cue" aria-live="polite"></div>
+<div class="end" id="end" hidden><small>FINISH</small><b id="outcome"></b><p id="summary"></p><button id="again">한 번 더</button></div>
+</div>
+<div class="timeline"><div id="progress"></div></div>
+<div class="controls"><button id="play" class="go"></button>
+<button id="prev" title="이전 라운드" aria-label="이전 라운드"><svg viewBox="0 0 24 24"><path d="M5 5h2v14H5zm14 0v14L9 12z"/></svg></button>
+<button id="next" title="다음 라운드" aria-label="다음 라운드"><svg viewBox="0 0 24 24"><path d="M19 5h-2v14h2zM5 5v14l10-7z"/></svg></button>
+<button id="reset" title="처음부터" aria-label="처음부터"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" d="M4 10a8 8 0 1 1 1 6M4 4v6h6"/></svg></button>
+<label id="continuous"><input id="auto" type="checkbox" checked>연속 재생</label>
+<div id="keys" hidden><button data-key="left">←</button><button data-key="duck">↓</button><button data-key="right">→</button></div>
+</div>
+</section>
+<aside>
+<section id="analysis">
+<div class="model"><b>동작 인식</b><select aria-label="모델 변경" id="method"><option value="both">최종 모델</option><option value="base">수업 기본 모델</option></select></div>
+<div class="film">
+<video muted playsinline preload="auto" id="video"></video>
+<canvas id="pose" width="540" height="960"></canvas>
+<span id="source"></span><label><input type="checkbox" id="skeleton" checked>관절</label>
+<div id="prediction"></div>
+</div>
+<div class="details"><small>동작별 예측 확률</small><span id="clipNo"></span></div>
+<div id="bars"></div>
+</section>
+<section id="manual" hidden>
+<small>HOW TO PLAY</small><h2>길이 열리는 쪽으로<br>피하세요.</h2>
+<p>매 라운드 중앙에서 출발합니다. 장애물이 다가오는 동안 방향키를 누르세요. 마지막으로 누른 동작을 한 번 실행합니다.</p>
+<div><kbd>←</kbd>왼쪽으로 이동</div><div><kbd>→</kbd>오른쪽으로 이동</div><div><kbd>↓</kbd>가로 장벽 아래로 숙이기</div>
+<p>12라운드의 장애물이 무작위로 등장합니다. 한 번 피할 때마다 100점입니다.</p>
+</section>
+</aside>
+</div>
+<section id="playlist">
+<div class="row"><b>테스트 영상</b><span id="clipName"></span><small>수행자 기준 방향</small></div>
+<div id="rounds"></div>
+</section>
+<footer id="guide">영상 한 편당 한 번 움직입니다. 촬영한 사람의 왼쪽은 게임에서도 왼쪽입니다. <span>Space &nbsp; 재생 · 일시정지</span></footer>
+</main>
+<script src="data.js"></script><script src="predict.js"></script><script src="scene.js"></script><script src="game.js"></script>
+</body></html>

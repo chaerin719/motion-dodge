@@ -1,0 +1,13 @@
+﻿feature,seed,selected_epoch,input_values,train_windows,val_windows,correct_windows,val_videos,correct_videos
+base,42,16,2970,45,6,6,3,3
+base,43,2,2970,45,6,6,3,3
+base,44,9,2970,45,6,6,3,3
+ankle,42,14,3030,45,6,6,3,3
+ankle,43,4,3030,45,6,6,3,3
+ankle,44,4,3030,45,6,5,3,2
+hip,42,3,3000,45,6,6,3,3
+hip,43,2,3000,45,6,6,3,3
+hip,44,6,3000,45,6,6,3,3
+both,42,3,3060,45,6,6,3,3
+both,43,2,3060,45,6,6,3,3
+both,44,3,3060,45,6,6,3,3

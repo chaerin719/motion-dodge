@@ -1,0 +1,5 @@
+﻿method,correct,total,duck,left,right,floral,leggings,window_correct,window_count
+base,8,12,4,0,4,6,2,19,32
+ankle,10,12,4,2,4,7,3,22,32
+hip,12,12,4,4,4,9,3,32,32
+both,12,12,4,4,4,9,3,32,32

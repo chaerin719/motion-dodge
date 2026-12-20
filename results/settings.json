@@ -1,0 +1,24 @@
+{
+  "epochs": 30,
+  "batch_size": 16,
+  "lr": 0.001,
+  "optimizer": "Adam",
+  "labels": [
+    "duck",
+    "left",
+    "right"
+  ],
+  "loss": "CrossEntropyLoss",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "features": [
+    "base",
+    "ankle",
+    "hip",
+    "both"
+  ],
+  "selection": "first highest validation window accuracy"
+}

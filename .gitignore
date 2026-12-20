@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.MOV
+*.MP4
+*.avi
+*.mkv
+*.webm
+*.zip
+.venv/
+.env
+.vscode/
+*.tmp
+private/
+
